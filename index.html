@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-TAFAIL</title>
+
+    <!-- css & bootstrap file  -->
+     <link rel="stylesheet" href="css/all.min.css">
+     <link rel="stylesheet" href="css/bootstrap.min.css">
+     <link rel="stylesheet" href="css/style.css">
+      <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap"
+      rel="stylesheet"
+    />
+      <!-- Swiper CSS -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+  />
+</head>
+<body>
+      <!-- navbar  -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-end" href="#home">
+          <span class="fw-bold me-3 me-md-3 fs-2 text-primary"> E-TAFAIL </span>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav" dir="ltr">
+          <ul class="navbar-nav" dir="rtl">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#home">
+                الرئيسية</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about"> نبذة عننا </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#product"> المنتجات </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact"> تواصل معنا </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- // navbar // -->
+      
+    <!-- shopping  -->
+       <div class="shopping-cart">
+          <a href="#" class="pt-2 px-3 close" style="display: inline-block;"><i class="fa-solid fa-close fs-3 text-dark"></i></a>
+         <h2 class="main-title pt-0"> سلة المشتريات </h2>
+         <p class="text-black-50 text-center">هذه سلة مشتريات تجريبية ول تدعم عمليات شراء حقيقية</p>
+         <div class="container py-2">
+           <div class="row">
+             <div class="col-12 col-md-6 col-lg-4 mb-3 mb-lg-0">
+                 <div class="product-box bg-light">
+                     <div class="img-box">
+                      <img src="image/p6.jpg" alt="product" class="img-fluid">
+                     </div>
+                     <div class="content p-2 p-lg-3 ">
+                      <h3 class="fw-bold text-primary">أسم المنتج </h3>
+                       <p class="text-blck-50"> وصف بسيط عن المنتج يعطي أنطباع عنه</p>
+                       <span class="d-block text-center fw-bold">200$</span>
+                       <button class="btn btn-danger d-block w-75 mx-auto">أزالة من السلة</button>
+                     </div>
+                   </div>
+             </div>
+             <div class="col-12 col-md-6 col-lg-4 mb-3 mb-lg-0">
+                 <div class="product-box bg-light">
+                     <div class="img-box">
+                      <img src="image/p4.jpg" alt="product" class="img-fluid">
+                     </div>
+                     <div class="content p-2 p-lg-3">
+                      <h3 class="fw-bold text-primary">أسم المنتج </h3>
+                       <p class="text-blck-50"> وصف بسيط عن المنتج يعطي أنطباع عنه</p>
+                       <span class="d-block text-center fw-bold">200$</span>
+                       <button class="btn btn-danger d-block w-75 mx-auto">أزالة من السلة</button>
+                     </div>
+                   </div>
+             </div>
+             <div class="col-12 col-md-6 col-lg-4 mb-3 mb-lg-0">
+                 <div class="product-box bg-light">
+                     <div class="img-box">
+                      <img src="image/p2.jpg" alt="product" class="img-fluid">
+                     </div>
+                     <div class="content p-2 p-lg-3">
+                      <h3 class="fw-bold text-primary">أسم المنتج </h3>
+                       <p class="text-blck-50"> وصف بسيط عن المنتج يعطي أنطباع عنه</p>
+                       <span class="d-block text-center fw-bold">200$</span>
+                       <button class="btn btn-danger d-block w-75 mx-auto">أزالة من السلة</button>
+                     </div>
+                   </div>
+             </div>
+           </div>
+           <div class="mt-5 d-flex justify-content-between align-items-center">
+              <p class="fw-bold d-inline">
+                الأجمالي : <span class="text-warning"> 20300$ </span>
+              </p>
+              <a href="#" class="btn btn-success">تأكيد الشراء</a>
+           </div>
+         </div>
+       </div>
+    <!-- // shopping // -->
+    <!-- home  -->
+     <section id="home">
+       <div class="container d-flex justify-content-center align-items-center h-100">
+        <div class="content text-center">
+          <h2 class="text-bold home-title text-light mb-0">أكتشف تجربة تسوق بسيطة وأنيقة</h2>
+          <p class="text-white-50 fs-6">منتجات مختارة بعناية لتجربة عرض أحترافية</p>
+          <a href="#product" class="btn btn-primary"> تصفح المنتجات</a>
+        </div>
+       </div>
+     </section>
+    <!-- // home // -->
+
+    <!-- about -->
+     <section id="about">
+       <div class="container">
+         <h2 class="main-title"> من نحن </h2>
+         <div class="row mt-5">
+             <div class="col-12 col-md-4">
+               <h2 class="nav-brand mb-3 mb-lg-0">
+                <span class="text-primary fw-bold fs-1">E-TAFAIL</span>
+               </h2>
+             </div>
+            <div class="col-12 col-md-8">
+                <span class="fs-4 fw-bold"> هو نموذج متجر إلكتروني تجريبي يهدف إلى عرض تجربة 
+تسوق رقمية بسيطة واحترافية. نركز على التصميم الجذاب وسهولة 
+االستخدام لمساعدة العمالء على تصور شكل متاجرهم اإللكترونية قبل 
+تنفيذها فعليًا.</span>
+            </div>
+         </div>
+       </div>
+     </section>
+    <!-- // about // -->
+
+    <!-- product  -->
+     <section id="product">
+       <div class="container">
+         <div class="main-title">المنتجات</div>
+         <div class="swiper product-slider mt-5">
+          <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                 <div class="product-box bg-light">
+                   <div class="img-box">
+                    <img src="image/p2.jpg" alt="product" class="img-fluid">
+                   </div>
+                   <div class="content p-2 p-lg-3">
+                    <h3 class="fw-bold text-primary">أسم المنتج </h3>
+                     <p class="text-blck-50"> وصف بسيط عن المنتج يعطي أنطباع عنه</p>
+                     <span class="d-block text-center fw-bold">200$</span>
+                     <button class="btn btn-primary d-block w-75 mx-auto">أضف للسلة</button>
+                   </div>
+                 </div>
+              </div>
+              <div class="swiper-slide">
+                 <div class="product-box bg-light">
+                   <div class="img-box">
+                    <img src="image/p1.jpg" alt="product" class="img-fluid">
+                   </div>
+                   <div class="content p-2 p-lg-3">
+                    <h3 class="fw-bold text-primary">أسم المنتج </h3>
+                     <p class="text-blck-50"> وصف بسيط عن المنتج يعطي أنطباع عنه</p>
+                     <span class="d-block text-center fw-bold">200$</span>
+                     <button class="btn btn-primary d-block w-75 mx-auto">أضف للسلة</button>
+                   </div>
+                 </div>
+              </div>
+              <div class="swiper-slide">
+                 <div class="product-box bg-light">
+                   <div class="img-box">
+                    <img src="image/p3.jpg" alt="product" class="img-fluid">
+                   </div>
+                   <div class="content p-2 p-lg-3">
+                    <h3 class="fw-bold text-primary">أسم المنتج </h3>
+                     <p class="text-blck-50"> وصف بسيط عن المنتج يعطي أنطباع عنه</p>
+                     <span class="d-block text-center fw-bold">200$</span>
+                     <button class="btn btn-primary d-block w-75 mx-auto">أضف للسلة</button>
+                   </div>
+                 </div>
+              </div>
+              <div class="swiper-slide">
+                 <div class="product-box bg-light">
+                   <div class="img-box">
+                    <img src="image/p4.jpg" alt="product" class="img-fluid">
+                   </div>
+                   <div class="content p-2 p-lg-3">
+                    <h3 class="fw-bold text-primary">أسم المنتج </h3>
+                     <p class="text-blck-50"> وصف بسيط عن المنتج يعطي أنطباع عنه</p>
+                     <span class="d-block text-center fw-bold">200$</span>
+                     <button class="btn btn-primary d-block w-75 mx-auto">أضف للسلة</button>
+                   </div>
+                 </div>
+              </div>
+              <div class="swiper-slide">
+                 <div class="product-box bg-light">
+                   <div class="img-box">
+                    <img src="image/p5.jpg" alt="product" class="img-fluid">
+                   </div>
+                   <div class="content p-2 p-lg-3">
+                    <h3 class="fw-bold text-primary">أسم المنتج </h3>
+                     <p class="text-blck-50"> وصف بسيط عن المنتج يعطي أنطباع عنه</p>
+                     <span class="d-block text-center fw-bold">200$</span>
+                     <button class="btn btn-primary d-block w-75 mx-auto">أضف للسلة</button>
+                   </div>
+                 </div>
+              </div>
+              <div class="swiper-slide">
+                 <div class="product-box bg-light">
+                   <div class="img-box">
+                    <img src="image/p6.jpg" alt="product" class="img-fluid">
+                   </div>
+                   <div class="content p-2 p-lg-3">
+                    <h3 class="fw-bold text-primary">أسم المنتج </h3>
+                     <p class="text-blck-50"> وصف بسيط عن المنتج يعطي أنطباع عنه</p>
+                     <span class="d-block text-center fw-bold">200$</span>
+                     <button class="btn btn-primary d-block w-75 mx-auto">أضف للسلة</button>
+                   </div>
+                 </div>
+              </div>
+              <div class="swiper-slide">
+                 <div class="product-box bg-light">
+                   <div class="img-box">
+                    <img src="image/p7.jpg" alt="product" class="img-fluid">
+                   </div>
+                   <div class="content p-2 p-lg-3">
+                    <h3 class="fw-bold text-primary">أسم المنتج </h3>
+                     <p class="text-blck-50"> وصف بسيط عن المنتج يعطي أنطباع عنه</p>
+                     <span class="d-block text-center fw-bold">200$</span>
+                     <button class="btn btn-primary d-block w-75 mx-auto">أضف للسلة</button>
+                   </div>
+                 </div>
+              </div>
+              <div class="swiper-slide">
+                 <div class="product-box bg-light">
+                   <div class="img-box">
+                    <img src="image/p8.jpg" alt="product" class="img-fluid">
+                   </div>
+                   <div class="content p-2 p-lg-3">
+                    <h3 class="fw-bold text-primary">أسم المنتج </h3>
+                     <p class="text-blck-50"> وصف بسيط عن المنتج يعطي أنطباع عنه</p>
+                     <span class="d-block text-center fw-bold">200$</span>
+                     <button class="btn btn-primary d-block w-75 mx-auto">أضف للسلة</button>
+                   </div>
+                 </div>
+              </div>
+              <div class="swiper-slide">
+                 <div class="product-box bg-light">
+                   <div class="img-box">
+                    <img src="image/p9.jpg" alt="product" class="img-fluid">
+                   </div>
+                   <div class="content p-2 p-lg-3">
+                    <h3 class="fw-bold text-primary">أسم المنتج </h3>
+                     <p class="text-blck-50"> وصف بسيط عن المنتج يعطي أنطباع عنه</p>
+                     <span class="d-block text-center fw-bold">200$</span>
+                     <button class="btn btn-primary d-block w-75 mx-auto">أضف للسلة</button>
+                   </div>
+                 </div>
+              </div>
+          </div>
+        </div>
+        <!-- pagination  -->
+        <div class="swiper-pagination"></div>
+        <!-- button  -->
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+       </div>
+     </section>
+    <!-- // product // -->
+
+        <!-- footer  -->
+    <footer class="pt-5 px-1" id="contact">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 col-lg-6 mb-3 mb-lg-0">
+            <div>
+              <h2 style="display: inline-block navbar-brand">E-TAFAIL</h2>
+            </div>
+            <p class="text-black-50">
+              هو نموذج متجر إلكتروني تجريبي يهدف إلى عرض تجربة 
+تسوق رقمية بسيطة واحترافية. نركز على التصميم الجذاب وسهولة 
+االستخدام لمساعدة العمالء على تصور شكل متاجرهم اإللكترونية قبل 
+تنفيذها فعليًا.
+            </p>
+          </div>
+          <div class="col-6 col-lg-3">
+            <h3 class="mb-2">روابط مهمة</h3>
+            <ul>
+              <li>
+                <a href="#home" class="text-black-50 text-bold mb-1 p-1"
+                  >الرئيسية</a
+                >
+              </li>
+              <li>
+                <a href="#about" class="text-black-50 text-bold mb-1 p-1">
+                  من نحن</a
+                >
+              </li>
+              <li>
+                <a href="#product" class="text-black-50 text-bold mb-1 p-1">
+                  المنتجات</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="col-6 col-lg-3">
+            <h3 class="mb-3">تواصل معنا</h3>
+            <ul class="list-unstyled pt-2 text-black">
+              <li class="mb-2">
+                <i
+                  class="fa-brands fa-facebook fs-4"
+                  style="color: rgb(10, 63, 236)"
+                ></i>
+                <span class="fs-6 text-bold"> : E-TAFAIL </span>
+              </li>
+              <li class="mb-2">
+                <i
+                  class="fa-solid fa-envelope fs-4"
+                ></i>
+                <span class="fs-6 text-bold"> : E-TAFAIL@gmail.com </span>
+              </li>
+              <li class="mb-2">
+                <i class="fa-brands fa-whatsapp fs-4" style="color: green"></i>
+                : <span class="fs-6 text-bold" dir="ltr"> +249 110937529</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <hr>
+        <p class="text-center text-bold fs-5">&copy; جميع الحقوق محفوظة - <span style="color: #0474a5;">منصة تفائل </span></p>
+      </div>
+    </footer>
+    <!-- // footer // -->
+     <button class="btn btn-primary shopping"><i class="fa-solid fa-shopping-cart fs-3 text-light"></i></button>
+    
+</body>
+ <!-- js & bootstrap file  -->
+  <script src="js/all.min.js"></script>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <!-- swiper cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+         const swiper = new Swiper('.swiper', {
+      loop: true,
+      spaceBetween: 20,
+      slidesPerView: 1,
+      autoplay: {
+        delay: 2000,
+        disableOnInteraction: false,
+      },
+      pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+      },
+      navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+      },
+      breakpoints: {
+        767: { slidesPerView: 2 },
+        1100: { slidesPerView: 3 },
+        1400: { slidesPerView: 4 }
+      }
+    });
+  </script>
+    </script>
+</html>
